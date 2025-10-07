@@ -1,0 +1,95 @@
+{
+  "experience": [
+    {
+      "id": 1,
+      "year": "2025 — Presente",
+      "title": "Project Manager & Early Employee",
+      "company": "Hola FOMO",
+      "location": "Colombia",
+      "description": "Como uno de los primeros empleados y accionista de Hola FOMO (con un X% de participación), lidero la gestión de proyectos y contribuyo al crecimiento estratégico de la plataforma tecnológica para la creación y gestión de eventos.",
+      "achievements": [
+        "Participación activa en la etapa temprana de la startup, contribuyendo a la definición de procesos y estrategias",
+        "Gestión de equipos multidisciplinarios para el desarrollo de nuevas funcionalidades"
+      ]
+    },
+    {
+      "id": 2,
+      "year": "2024 — Presente",
+      "title": "Gerente de Proyectos",
+      "company": "CoderLabs",
+      "location": "Colombia y Estados Unidos · Remoto",
+      "description": "Liderazgo en la gestión y ejecución de proyectos tecnológicos, asegurando la entrega exitosa de soluciones de software personalizadas para diversos clientes.",
+      "achievements": [
+        "Planificación y seguimiento de proyectos de desarrollo de software",
+        "Coordinación entre equipos técnicos y clientes para garantizar el cumplimiento de requisitos",
+        "Implementación de metodologías ágiles para mejorar la eficiencia del desarrollo"
+      ]
+    },
+    {
+      "id": 3,
+      "year": "2024 — Presente",
+      "title": "Digital Operations & Partnership Manager",
+      "company": "InnoGrowth",
+      "location": "Barcelona, España · Remoto",
+      "description": "Liderazgo en la consolidación y gestión del ecosistema digital de Cámara de Empresarios de Barcelona (CIE Barcelona), tras la adquisición del contrato en diciembre de 2024. Responsable de la transformación digital integral de la institución.",
+      "achievements": [
+        "Gestión integral de la infraestructura digital: Supervisión de múltiples sitios web, sistemas de automatización y plataformas digitales de la cámara de comercio.",
+        "Integración de sistemas: Implementación de soluciones para conectar plataformas internas con servicios de terceros, mejorando la eficiencia operativa.",
+        "Desarrollo de tecnología personalizada: Liderazgo en la creación de herramientas digitales para optimizar los procesos internos de la cámara."
+      ]
+    },
+    {
+      "id": 4,
+      "year": "2024",
+      "title": "Desarrollador Full Stack",
+      "company": "Hypersoft",
+      "location": "Barranquilla, Colombia · Hibrido",
+      "description": "Desarrollo de aplicaciones web completas, trabajando tanto en el frontend como en el backend para crear soluciones tecnológicas innovadoras.",
+      "achievements": [
+        "Desarrollo de funcionalidades clave en aplicaciones web",
+        "Colaboración en el diseño de arquitecturas escalables",
+        "Implementación de mejores prácticas de desarrollo"
+      ]
+    },
+    {
+      "id": 5,
+      "year": "2023 — 2024",
+      "title": "Investigador en Semillero de Investigación",
+      "company": "Universidad Libre",
+      "location": "Barranquilla, Colombia",
+      "description": "Investigador en el semillero de la Universidad Libre, enfocado en el desarrollo de soluciones tecnológicas innovadoras, incluyendo dispositivos de geolocalización y realidad virtual, con participación activa en eventos académicos departamentales.",
+      "achievements": [
+        "Ponente en el XXI Encuentro Departamental de Semilleros de Investigación RedCOLSI Nodo Atlántico (2024) con el proyecto 'Virtual Reality UnilibreBaq', realizado en la Corporación Universitaria Reformada del 28 al 31 de mayo de 2024.",
+        "Ponente en el XX Encuentro Departamental de Semilleros de Investigación RedCOLSI Nodo Atlántico (2023) con el proyecto 'Dispositivo de geolocalización inteligente para el cuidado y seguridad de los adultos mayores con demencia', realizado del 31 de mayo al 2 de junio de 2023."
+      ],
+      "cvLacUrl": "https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002333472"
+    },
+    {
+      "id": 6,
+      "year": "2023 — 2024",
+      "title": "Analista de Datos Junior",
+      "company": "Fundación Santo Domingo",
+      "location": "Barranquilla, Colombia · Presencial",
+      "description": "Análisis y gestión de datos para apoyar la toma de decisiones estratégicas en la fundación, con énfasis en el servicio al cliente y manejo de bases de datos.",
+      "achievements": [
+        "Gestión y análisis de bases de datos para informes y toma de decisiones",
+        "Atención al cliente y soporte en el manejo de información",
+        "Uso avanzado de herramientas de Office 365 para análisis y presentación de datos"
+      ]
+    },
+    {
+      "id": 7,
+      "year": "2021 — 2023",
+      "title": "Desarrollador Full Stack Freelance",
+      "company": "Autónomo",
+      "location": "Remoto",
+      "description": "Desarrollo de soluciones web completas con enfoque en comercio electrónico, abarcando tanto el front-end como el back-end, junto con garantía de calidad.",
+      "achievements": [
+        "Desarrollo Back-end: Gestión de seguridad en aplicaciones e-commerce, consumo de APIs, y optimización del rendimiento con Node.js, NestJS, MongoDB y MySQL.",
+        "Desarrollo Front-end: Implementación de interfaces de usuario para e-commerce con React.js y Next.js, optimización de estrategias visuales y consumo de APIs.",
+        "Garantía de Calidad: Especialización en aseguramiento de calidad, implementación de pruebas y mejora continua de procesos.",
+        "Tecnologías utilizadas: Node.js, NestJS, React.js, Next.js, MongoDB, MySQL, Git, metodologías ágiles, y herramientas de control de calidad."
+      ]
+    }
+  ]
+}

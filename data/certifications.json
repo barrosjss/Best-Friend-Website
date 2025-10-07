@@ -1,0 +1,51 @@
+{
+  "certifications": [
+    {
+      "id": 1,
+      "name": "CCSK v4.1 Foundation Training",
+      "issuer": "Cloud Security Alliance",
+      "date": "25 nov. 2023",
+      "credentialId": "CCSK-v4-1",
+      "url": "https://drive.google.com/file/d/1bR4yhi0Pl_xce-4deO95tT9nCBGWNoNl/view",
+      "skills": ["Cloud Security", "Cybersecurity", "CCSK"]
+    },
+    {
+      "id": 2,
+      "name": "Data Scientist",
+      "issuer": "Universidad Libre",
+      "date": "abr. 2023",
+      "credentialId": "15222906",
+      "url": "https://drive.google.com/file/d/18Br7gQ9DZ2AWGIEVkucbkq1bvaLkJ53Q/view",
+      "skills": ["Big Data", "Data Science", "Python"]
+    },
+    {
+      "id": 3,
+      "name": "SQL: Creación de Bases de Datos (De cero a profesional)",
+      "issuer": "DataBoosters Academy en Udemy",
+      "date": "may. 2021",
+      "credentialId": "UC-43e40771-735f-48e2-8156-095be13c760a",
+      "url": "https://www.udemy.com/certificate/UC-43e40771-735f-48e2-8156-095be13c760a/",
+      "skills": ["SQL", "Database Design", "Data Management"]
+    },
+    {
+      "id": 4,
+      "name": "Introduction to IoT",
+      "issuer": "Cisco Networking Academy",
+      "date": "23 nov. 2020",
+      "credentialId": "1CRG4gYjuWyky3tQCisnNjo6d3bQb8xCI",
+      "url": "https://drive.google.com/file/d/1CRG4gYjuWyky3tQCisnNjo6d3bQb8xCI/view",
+      "skills": ["IoT", "Networking", "Digital Transformation", "Automation", "Cybersecurity"],
+      "description": "Successfully completed the Cisco Networking Academy® Introduction to IoT course, demonstrating capabilities in explaining IoT's impact on digital transformation, the importance of software and data in digital businesses, advantages of automation and AI, intent-based networking concepts, and the need for enhanced security in a digitized world."
+    },
+    {
+      "id": 5,
+      "name": "PCAP: Programming Essentials in Python",
+      "issuer": "Cisco Networking Academy & Python Institute",
+      "date": "08 oct. 2020",
+      "credentialId": "1cnLUGcKsnPfXNoeasg2BptF9lwJLcNc",
+      "url": "https://drive.google.com/file/d/1cnLUGcKsnPfXNoeasg2BptF9lwJLcNc-/view",
+      "skills": ["Python", "Object-Oriented Programming", "Algorithms", "Data Structures", "Debugging"],
+      "description": "Successfully completed the PCAP: Programming Essentials in Python course, covering universal programming concepts, Python syntax and semantics, object-oriented programming, and development tools. This certification prepares for the PCAP – Certified Associate in Python Programming certification from the OpenEDG Python Institute."
+    }
+  ]
+}

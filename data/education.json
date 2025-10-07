@@ -1,0 +1,25 @@
+{
+  "education": [
+    {
+      "id": 1,
+      "degree": "Ingeniero de Sistemas",
+      "institution": "Universidad Libre",
+      "period": "2020 — 2024",
+      "description": "Formación integral en ingeniería de sistemas con énfasis en gestión de proyectos tecnológicos, desarrollo de software e investigación y desarrollo (I+D).",
+      "achievements": [
+        "Participación en proyectos de I+D con aplicaciones prácticas"
+      ]
+    },
+    {
+      "id": 2,
+      "degree": "Técnico en Sistemas Informáticos",
+      "institution": "Institucion Universitare Itsa",
+      "period": "2019",
+      "description": "Diseñar, desarrollar, configurar y administrar sistemas de información y computación.",
+      "achievements": [
+        "Programa del estado",
+        "Mejor de la clase"
+      ]
+    }
+  ]
+}
